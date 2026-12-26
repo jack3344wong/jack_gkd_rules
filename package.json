@@ -1,0 +1,44 @@
+{
+  "name": "jack_gkd_rules",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "gkd": {
+    "outDir": "dist",
+    "file": "jack_gkd_rules.json5",
+    "versionFile": "jack_gkd_rules.version.json5",
+    "changelog": "CHANGELOG.md",
+    "README.md": "README.md"
+  },
+  "scripts": {
+    "format": "prettier --cache --write ./**/*.{js,cjs,mjs,ts,jsx,tsx,json}",
+    "lint": "eslint --cache --fix ./**/*.{js,cjs,mjs,ts,jsx,tsx}",
+    "check": "tsc --noEmit && tsx ./scripts/check.ts",
+    "build": "tsc --noEmit && tsx ./scripts/build.ts"
+  },
+  "dependencies": {
+    "@commitlint/cli": "20.2.0",
+    "@commitlint/config-conventional": "20.2.0",
+    "@commitlint/types": "20.2.0",
+    "@eslint/js": "9.39.1",
+    "@gkd-kit/api": "0.8.0",
+    "@gkd-kit/define": "0.0.1",
+    "@gkd-kit/tools": "0.8.0",
+    "@types/node": "25.0.0",
+    "eslint": "9.39.1",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-unused-imports": "4.3.0",
+    "json5": "2.2.3",
+    "lint-staged": "16.2.7",
+    "prettier": "3.7.4",
+    "simple-git-hooks": "2.13.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.49.0"
+  },
+  "packageManager": "pnpm@10.25.0",
+  "engineStrict": true,
+  "engines": {
+    "node": ">=22"
+  }
+}
