@@ -4,9 +4,9 @@
 
 ## 订阅统计
 
-- 当前版本: v0
-- 已适配应用: 15 个（详见 [dist/README.md](./dist/README.md)）
-- 应用规则组: 181 个
+- 当前版本: v1
+- 已适配应用: 16 个（详见 [dist/README.md](./dist/README.md)）
+- 应用规则组: 183 个
 - 全局规则组: 3 个
 
 ## 导入 GKD
